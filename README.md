@@ -16,9 +16,12 @@ Proje, Programlama 2 standartlarına uygun olarak ileri düzey OOP prensiplerini
 
 Kapsülleme (Encapsulation): DatabaseManager sınıfı içinde veritabanı kimlik bilgileri __config gibi özel (private) değişkenlerde saklanarak korunmuştur.
 
+
 Kalıtım (Inheritance): DesktopInterface sınıfı, BaseClient sınıfından miras alarak ortak metodları kullanır ve kod tekrarını önler.
 
+
 Bileşim (Composition): ApiService sınıfı, kendi içinde bir DatabaseManager nesnesi barındırarak modüller arası işlevsel bağ kurar.
+
 
 Hata Yönetimi (Error Handling): try-except blokları ile kullanıcı hataları ve bağlantı kopmaları yönetilir.
 
