@@ -74,7 +74,9 @@ Bu komut, Flask API sunucusunu arka planda başlatır. Terminali kapatmayın.
 
 Masaüstü Uygulamasını Başlatın: İkinci bir terminal penceresi açın ve arayüzü çalıştırın:(İlk terminal visual studio olarak çalıştırılıp ikinci terminal olarakta cmd kullanılmıştır.)
 
-python desktop_app.py veya py desktop_app.py
+4.)Dosya hangi konumda ve dosyada ise cmd ye orayı tanımlayın. 
+
+5.)python desktop_app.py veya py desktop_app.py      bu kodu cmd ye yazın(2. terminal)
 
 Artık ekrandaki menüyü (Listele, Ekle, Sil) kullanarak işlem yapabilirsiniz.
 
