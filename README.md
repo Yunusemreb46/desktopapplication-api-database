@@ -41,7 +41,7 @@ Sistemi hayata geçiren ana dosyadır. Çoklu iş parçacığı (Multi-threading
 
 Adım Adım Proje Kurulum ve Çalıştırma Rehberi
 
-1. Veritabanı Ortamının Hazırlanması (PostgreSQL)
+1.) Veritabanı Ortamının Hazırlanması (PostgreSQL)
 Proje verileri kalıcı olarak saklamak için PostgreSQL kullanır.
 
 Kurulum: PostgreSQL'i bilgisayarınıza kurun ve pgAdmin uygulamasını açın.
@@ -59,12 +59,12 @@ CREATE TABLE veriler (
 
 Şifre Kontrolü: database_manager.py dosyasındaki password kısmının, kendi PostgreSQL şifrenizle aynı olduğundan emin olun.
 
-2. Yazılım Gereksinimlerinin Yüklenmesi
+2.) Yazılım Gereksinimlerinin Yüklenmesi
 Bilgisayarınızda Python yüklü olmalıdır. Ardından, projenin bağımlılıklarını yüklemek için terminale şu komutu yazın:
 
 pip install flask requests psycopg2-binary
 
-3. Sistemin Çalıştırılma Sırası
+3.) Sistemin Çalıştırılma Sırası
 Sistem "İstemci-Sunucu" mimarisiyle çalıştığı için çalıştırma sırası kritiktir:
 
 Ana Sunucuyu Başlatın: İlk terminali açın ve main.py dosyasını çalıştırın:
