@@ -31,6 +31,5 @@ class SystemController:
             sys.exit()
 
 if __name__ == "__main__":
-    # Sınıf üzerinden nesne türetilerek sistem başlatılır
     yonetici = SystemController()
     yonetici.sunucuyu_calistir()
