@@ -3,7 +3,6 @@ from database_manager import DatabaseManager
 import datetime
 
 class ApiService:
-    """Masaüstü uygulaması ile DB arasındaki köprü sınıfı."""
     def __init__(self):
         self.app = Flask(__name__)
         self.db = DatabaseManager()
@@ -29,7 +28,6 @@ class ApiService:
 
         @self.app.route('/api/sil/<int:id>', methods=['DELETE'])
         def sil(id):
-            """ID bazlı silme isteğini karşılar."""
             self.__log_istek("DELETE", f"/api/sil/{id}")
             if self.db.veri_sil(id):
                 return make_response(jsonify({"mesaj": "Kayit silindi"}), 200)
