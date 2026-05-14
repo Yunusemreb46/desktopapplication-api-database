@@ -4,12 +4,12 @@ import sys
 from api_service import ApiService
 
 class SystemController:
-    """Tüm sistem bileşenlerini başlatan yönetici sınıf."""
+    
     def __init__(self):
         self.api_server = ApiService()
 
     def sunucuyu_calistir(self):
-        """API'yi bir thread üzerinde güvenli bir şekilde başlatır."""
+
         motor = threading.Thread(target=self.api_server.calistir, daemon=True)
         motor.start()
         
