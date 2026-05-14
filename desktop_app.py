@@ -2,7 +2,6 @@ import requests
 import os
 
 class BaseClient:
-    """Tüm istemci türleri için ortak özellikleri içeren Ana Sınıf (Kalıtım)."""
     def __init__(self, url):
         self.url = url
     
@@ -10,7 +9,6 @@ class BaseClient:
         print(f"[SİSTEM MESAJI]: {mesaj}")
 
 class DesktopInterface(BaseClient):
-    """Görsel terminal arayüzünü yöneten Alt Sınıf."""
     def __init__(self, url):
         super().__init__(url)
 
