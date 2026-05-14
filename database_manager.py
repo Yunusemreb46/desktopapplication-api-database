@@ -2,7 +2,6 @@ import psycopg2
 from psycopg2 import extras
 
 class DatabaseManager:
-    """PostgreSQL işlemlerini yöneten kapsüllenmiş sınıf."""
     def __init__(self):
         self.__config = {
             "dbname": "robotik_db",
@@ -44,14 +43,13 @@ class DatabaseManager:
         finally: conn.close()
 
     def veri_sil(self, veri_id):
-        """Belirtilen ID'ye sahip kaydı veritabanından siler."""
         conn = self._baglanti_kur()
         if not conn: return False
         try:
             with conn:
                 with conn.cursor() as cur:
                     cur.execute("DELETE FROM veriler WHERE id = %s", (veri_id,))
-                    if cur.rowcount == 0: return False # Silinecek kayıt bulunamadı
+                    if cur.rowcount == 0: return False 
                     conn.commit(); return True
         except Exception as e:
             print(f"[DB HATA]: Silme işlemi başarısız: {e}"); return False
