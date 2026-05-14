@@ -71,5 +71,5 @@ class DesktopInterface(BaseClient):
             else: print(f"\n[!] Hatalı Giriş: {secim}")
 
 if __name__ == "__main__":
-    app = DesktopInterface("http://127.0.0.1:5000/api")
-    app.baslat()
+    yonetici = SystemController()
+    yonetici.sunucuyu_calistir()
